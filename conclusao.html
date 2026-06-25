@@ -15,7 +15,7 @@
         <link rel="canonical" href="https://stahe.github.io/pt-jsf2-pf-pfm-juin-2012/conclusao.html">
       
       
-        <link rel="prev" href="exemplo-de-aplicacao-06-rdvmedecins-pfm-spring.html">
+        <link rel="prev" href="aplicacao-exemplo-06-rdvmedecins-pfm-spring.html">
       
       
       
@@ -54,6 +54,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -463,14 +465,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-de-aplicacao-04-rdvmedecins-pf-spring.html" class="md-nav__link">
+      <a href="aplicacao-exemplo-04-rdvmedecins-pf-spring.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    7. Exemplo de aplicação-04: rdvmedecins-pf-spring
+    7. Aplicação exemplo-04: rdvmedecins-pf-spring
   
 
     
@@ -544,14 +546,14 @@
   
   
     <li class="md-nav__item">
-      <a href="exemplo-de-aplicacao-06-rdvmedecins-pfm-spring.html" class="md-nav__link">
+      <a href="aplicacao-exemplo-06-rdvmedecins-pfm-spring.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    10. Exemplo de aplicação-06: rdvmedecins-pfm-spring
+    10. Aplicação exemplo-06: rdvmedecins-pfm-spring
   
 
     
@@ -618,9 +620,9 @@
 
 
 
-<p><a id="refheading1267571553644564"></a></p>
+<p><span id="refheading1267571553644564" name="refheading1267571553644564" class="odt-bookmark-anchor"></span></p>
 <h1 id="11-conclusao">11. <span style="color: #365f91">Conclusão</span></h1>
-<p><span style="color: #000000">Vamos resumir o trabalho realizado neste documento. Apresentámos três frameworks web: Java Server Faces, PrimeFaces e PrimeFaces Mobile, e implementámo-los em seis aplicações Java EE:</span></p>
+<p><span style="color: #000000">Vamos recapitular o trabalho realizado neste documento. Apresentámos três frameworks web: Java Server Faces, PrimeFaces e PrimeFaces Mobile, e implementámo-los em seis aplicações Java EE:</span></p>
 <ul>
   <li><span style="color: #000000">01: JSF / EJB3 / Glassfish,</span>
   </li>
@@ -637,13 +639,13 @@
 </ul>
 
 <p><span style="color: #000000">A arquitetura da aplicação de exemplo era a seguinte num ambiente EJB / Glassfish:</span></p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000051800000112409E9AC4.png" width="652" height="137" style="display:inline-block; margin:4px;width:17.251cm;height:3.625cm;" class="odt-zoomable" data-zoom-src="images/100000000000051800000112409E9AC4.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000051800000112409E9AC4.png" width="652" height="137" style="display:inline-block; margin:4px;width:17.251cm;height:3.625cm;" class="odt-zoomable" data-zoom-src="images/100000000000051800000112409E9AC4.png" /></td></tr></table>
 
-<p><span style="color: #000000">ou esta, num ambiente Spring/Tomcat:</span></p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000004E00000010C56D73A82.png" width="624" height="134" style="display:inline-block; margin:4px;width:16.51cm;height:3.545cm;" class="odt-zoomable" data-zoom-src="images/10000000000004E00000010C56D73A82.png" /></td></tr></table>
+<p><span style="color: #000000">ou esta, num ambiente Spring / Tomcat:</span></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000004E00000010C56D73A82.png" width="624" height="134" style="display:inline-block; margin:4px;width:16.51cm;height:3.545cm;" class="odt-zoomable" data-zoom-src="images/10000000000004E00000010C56D73A82.png" /></td></tr></table>
 
-<p><span style="color: #000000">Utilizámos uma arquitetura em camadas desde a primeira versão. Esta arquitetura foi mantida em todas as versões subsequentes. Por fim, a camada [web] foi implementada sucessivamente utilizando as estruturas Java Server Faces, PrimeFaces e PrimeFaces Mobile. Segue o padrão MVC (Model-View-Controller).</span></p>
-<p><span style="color: #000000">Foi um processo longo que poderia ser melhorado. Ao analisá-lo, percebi que algumas das escolhas feitas não foram necessariamente as melhores. Deixo ao leitor a tarefa de se apropriar deste documento e, a partir daí, desenvolvê-lo.</span></p>
+<p><span style="color: #000000">Utilizámos uma arquitetura em camadas desde a primeira versão. Esta foi mantida em todas as versões seguintes. Por fim, a camada [web] foi implementada sucessivamente com os frameworks Java Server Faces, Primefaces e Primefaces Mobile. Respeita o modelo MVC (Modelo-Vista-Controlador).</span></p>
+<p><span style="color: #000000">Foi um trabalho demorado que pode ser melhorado. Ao reler o texto, descobri que algumas das escolhas feitas não foram necessariamente as melhores. Deixo ao leitor a tarefa de assimilar este documento para, posteriormente, o superar.</span></p>
 
 
 
